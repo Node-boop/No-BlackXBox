@@ -1,3 +1,5 @@
+
+
 class SketchPad{
     constructor(container,size=400){
         
@@ -64,7 +66,7 @@ class SketchPad{
                 
             } 
         };
-        this.canvas.onmouseup = ()=>{
+        document.onmouseup = ()=>{
             this.isDrawing = false
         }
         this.canvas.ontouchstart = (event)=>{
@@ -75,7 +77,7 @@ class SketchPad{
             const location = event.touches[0]
             this.canvas.onmousemove(location)
         }
-        this.canvas.ontouchend = ()=>{
+        document.ontouchend = ()=>{
             
             this.canvas.onmouseup()
         }
